@@ -14,7 +14,7 @@ The current state of compatibility with the openQASM specification is the follow
 * [x] User-defined gates call
 * [x] Measurements
 * [x] Comments
-* [ ] Include statements
+* [x] Include statements
 * [ ] Reset statements
 * [ ] Barrier statements
 * [ ] Conditional statements
