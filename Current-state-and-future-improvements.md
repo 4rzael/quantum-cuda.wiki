@@ -16,7 +16,7 @@ The current state of compatibility with the openQASM specification is the follow
 * [x] Comments
 * [x] Include statements
 * [ ] Reset statements
-* [ ] Barrier statements
+* [x] Barrier statements
 * [ ] Conditional statements
 
 ## Following work
