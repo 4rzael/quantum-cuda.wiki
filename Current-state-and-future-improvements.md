@@ -15,15 +15,14 @@ The current state of compatibility with the openQASM specification is the follow
 * [x] Measurements
 * [x] Comments
 * [x] Include statements
-* [ ] Reset statements
+* [x] Reset statements
 * [x] Barrier statements
-* [ ] Conditional statements
+* [x] Conditional statements
 
 ## Following work
 
 The following steps to be implemented will be:
 
-* [ ] Full openQASM compatibility
-* [ ] Circuit optimisation (compression in less steps)
-* [ ] GPU executor benchmarking
+* [ ] GPU executor benchmarking and optimization
+* [ ] Cluster computing implementation
 * [ ] ???
